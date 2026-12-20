@@ -1,0 +1,16 @@
+{
+  "name": "campus-library-dev",
+  "version": "1.0.0",
+  "description": "校园图书借阅管理系统 - 软件过程与项目管理实验二 | 学号:2024214383 | 作者:tangjianghua",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node test/smoke.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "tangjianghua (2024214383)",
+  "license": "MIT"
+}
